@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#168D46">
+<title>HF R8way | Heart Failure Clinic Network</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    font-family: 'Sarabun', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #d7f7df,
+        #f4fff5,
+        #b9edc8
+    );
+    color: #16452c;
+}
+
+.card {
+    width: 100%;
+    max-width: 560px;
+    padding: 45px 30px;
+    background: #ffffff;
+    border: 1px solid #ccebd5;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(12, 120, 55, 0.12);
+}
+
+.logo {
+    width: 95px;
+    height: 95px;
+    margin: 0 auto 20px;
+    border-radius: 26px;
+    background: linear-gradient(135deg, #087c43, #39c96b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo svg {
+    width: 60px;
+    height: 60px;
+}
+
+h1 {
+    color: #087c43;
+    font-size: 44px;
+    margin: 10px 0 0;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 5px 0 20px;
+}
+
+.description {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #527460;
+}
+
+.region {
+    font-size: 25px;
+    font-weight: 700;
+    color: #168d46;
+    margin: 15px 0;
+}
+
+.login-button {
+    display: block;
+    text-decoration: none;
+    background: linear-gradient(135deg, #087c43, #2ebd65);
+    color: #ffffff;
+    padding: 18px 20px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 30px;
+    transition: 0.2s;
+    box-shadow: 0 6px 20px rgba(22, 141, 70, 0.2);
+}
+
+.login-button:hover {
+    transform: translateY(-3px);
+    background: #087c43;
+}
+
+.login-button:focus-visible {
+    outline: 3px solid #83d9a2;
+    outline-offset: 4px;
+}
+
+.info {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #527460;
+}
+
+.footer {
+    border-top: 1px solid #dceee1;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #527460;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 35px 22px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+    <div class="logo">
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="white"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+            <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+            <path d="M3 11h4l2-4 3 9 2-5h7"/>
+        </svg>
+    </div>
+
+    <h1>HF R8way</h1>
+
+    <div class="subtitle">
+        Heart Failure Clinic Network
+    </div>
+
+    <div class="description">
+        ระบบติดตามตัวชี้วัด<br>
+        การดูแลผู้ป่วยภาวะหัวใจล้มเหลว
+    </div>
+
+    <div class="region">
+        เขตสุขภาพที่ 8
+    </div>
+
+    <div class="description">
+        ระบบรายงานข้อมูลรายไตรมาส<br>
+        สำหรับโรงพยาบาลเครือข่าย
+    </div>
+
+    <a class="login-button"
+       href="https://script.google.com/macros/s/AKfycbx8kKAL1qn_UnNGYo7rPGDbICkqs5gCogTStdB3hSfGApXIxmYTeQizYFTF0mKkv0IQgg/exec">
+        เข้าสู่ระบบ HF CONNECT 8 →
+    </a>
+
+    <div class="info">
+        สำหรับเจ้าหน้าที่ Heart Failure Clinic
+    </div>
+
+    <div class="footer">
+        <strong>Developed by Toommeng</strong><br>
+        Heart Failure Clinic Network<br>
+        Regional Health 8
+    </div>
+
+</main>
+
+</body>
+</html>
